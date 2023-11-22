@@ -35,7 +35,7 @@
 
 Das Repository ist nun geklont und kann bearbeitet werden.
 
-Falls ein neues Repository angelegt werden soll, muss das Template eingebunden werden. Dass wird hier einmal kurz erklärt. Um diesen Schritt durchzuführen, muss Quarto richtig installiert worden sein (https://github.com/HSH-LeMaPy/exercise-template)
+Falls ein neues Repository angelegt werden soll, muss das Template eingebunden werden. Dass wird hier einmal kurz erklärt. Um diesen Schritt durchzuführen, muss Quarto richtig installiert worden sein (https://github.com/HSH-LeMaPy/exercise-template):
 
     1. Auf GitHub ein neues Repository erstellen
     2. Ordner anlegen, in den das Repository geklont werden soll
