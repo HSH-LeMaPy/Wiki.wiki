@@ -2,6 +2,7 @@
 * Voraussetzungen
   + GitHub-Account https://github.com/
   + Einladung zur GitHub-Organisation HSH-LeMaPy (muss von einem Mitglied durchgeführt werden)
+  + Installation von git https://git-scm.com/download/
 
 1. SSH-Key-Check 
    + Im User-Verzeichnis einen Ordner namens .ssh suchen und dort eine Datei mit Namen id_rsa.pub finden.
