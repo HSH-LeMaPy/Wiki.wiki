@@ -55,6 +55,7 @@ Falls ein neues Repository angelegt werden soll, muss das Template eingebunden w
     14. Bei der Frage, welchen Namen der Ordner erhalten soll, ihm den Namen "Aufgabenblaetter" geben.
     15. Die erstellte .gitignore-Datei in vom Aufgabenblaetter Ordner eine Ebene höher verschieben
     16. Der .gitignore-Datei die Zeile _output hinzufügen
+
 Beim Rendern wird eine neue .gitignore-Datei erstellt. Diese kann aber getrost ignoriert werden.
 
  
