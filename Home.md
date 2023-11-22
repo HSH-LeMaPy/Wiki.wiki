@@ -6,7 +6,7 @@
 
 1. SSH-Key-Check 
    + Im User-Verzeichnis einen Ordner namens .ssh suchen und dort eine Datei mit Namen id_rsa.pub finden.
-   + Sollte diese Datei vorhanden sein, kann der nächte Schritt übersprungen werden
+   + Sollte diese Datei vorhanden sein, kann der nächste Schritt (2. SSH-Key-Gen) übersprungen werden
 
 2. SSH-Key-Gen
     1. Konsole öffnen
