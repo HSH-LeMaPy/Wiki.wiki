@@ -10,7 +10,7 @@
 
 2. SSH-Key-Gen
     1. Konsole öffnen
-    2. ssh-keygen eintippen
+    2. _ssh-keygen_ eintippen
     3. Alles bestätigen
     4. .ssh Ordner im User-Verzeichnis suchen
     5. id_rsa.pub-Datei öffnen (mit Texteditor)
@@ -27,12 +27,12 @@
     1. Ordner anlegen, in den das Repository geklont werden soll
     2. Ordnerpfad kopieren
     3. Konsole öffnen
-    4. cd kopierter Pfad
+    4. cd _"kopierter Pfad"_
     5. GitHub öffnen
     6. Zum gewünschten Repository navigieren
     7. Quick-Setup --> SSH (alternativ Code --> Clone --> SSH)
     8. Link kopieren 
-    9. In der Konsole folgenden Befehl eintippen git clone "Link aus Schritt 8"
+    9. In der Konsole folgenden Befehl eintippen _git clone "Link aus Schritt 8"_
 
 Das Repository ist nun geklont und kann bearbeitet werden.
 
@@ -43,12 +43,12 @@ Falls ein neues Repository angelegt werden soll, muss das Template eingebunden w
     2. Ordner anlegen, in den das Repository geklont werden soll
     3. Ordnerpfad kopieren
     4. Konsole öffnen
-    5. cd kopierter Pfad
+    5. cd _"kopierter Pfad"_
     6. GitHub öffnen
     7. Zum gewünschten Repository navigieren
     8. Quick-Setup --> SSH (alternativ Code --> Clone --> SSH)
     9. Link kopieren 
-    10. In der Konsole folgenden Befehl eintippen git clone "Link aus Schritt 8"
+    10. In der Konsole folgenden Befehl eintippen _git clone "Link aus Schritt 8"_
     11. VS Code öffnen
     12. Mit VS Code in den Ordner aus Schritt 2 navigieren
     13. Ein Terminal in VS Code öffnen und folgenden Befehl eintippen quarto use template hsh-lemapy/exercise-template
