@@ -1,4 +1,3 @@
-# Installation Quarto Template
 * Voraussetzungen
   + GitHub-Account https://github.com/
   + Einladung zur GitHub-Organisation HSH-LeMaPy (muss von einem Mitglied durchgeführt werden)
