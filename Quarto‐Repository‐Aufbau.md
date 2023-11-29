@@ -1,3 +1,11 @@
 Link zum Template: https://github.com/HSH-LeMaPy/exercise-template
 
-Im Template existiert eine Kurzbeschreibung der Funktionen, hier soll nochmal detailliert darauf eingegangen werden, wie das Repository Aufgebaut ist.
+Im Template existiert eine Kurzbeschreibung der Funktionen, hier soll nochmal detailliert darauf eingegangen werden, wie das Repository aufgebaut ist.
+
+| Ordner| Beschreibung |
+| -------- | ------- |
+| _output | Das Zielverzeichnis, in dem die generierten Aufgabenblätter (by Default, PDF) abgelegt werden. Der Ordner wird beim Rendern nicht ins Repository geladen. |
+| Anhänge | Dateien, die direkt in das Zielverzeichnis kopiert werden. Diese können dann bspw. auf Moodle mit als Anhang hochgeladen werden, um Aufgaben zu bearbeiten. |
+| Aufgabenblätter | Definieren den Rahmen, für das Aufgabenblatt und referenzieren die Einzelaufgaben. |
+| Einzelaufgaben | Einzelne Aufgaben inkl. Lösungen. |
+| Ressourcen | Inhalte wie Bilder, die in die Aufgabenblätter eingebunden werden, aber nicht in das Zielverzeichnis kopiert werden. |
