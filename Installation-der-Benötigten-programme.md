@@ -64,7 +64,7 @@ winget install Git.Git
 
 zusätzlich zur editierung von `svg` grafiken. (mit quarto lassen sich keinen zeichnerischen grafiken erstellen)
 
-5. drawio
+5. drawio (wird derzeit nur für die statistik Presenationen benötigt)
 
 ```shell
 winget install JGraph.Draw
