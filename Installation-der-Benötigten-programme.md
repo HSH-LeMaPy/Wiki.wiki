@@ -5,8 +5,10 @@ zur installation (unter windows) gibt es zwei möglichkeiten.
 
 ### winget
 
-(empfolen)
+(empfolen,muss noch getesed werden bin gerade dabei)
+<!--
 
+-->
 
 winget ist ein packet manager ähnlich wie `pip` oder `conda` für python.
 
