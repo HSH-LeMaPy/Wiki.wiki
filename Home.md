@@ -4,7 +4,6 @@ Dies ist sowohl für Mitglieder des Projektes LeMaPy als auch für Anwender, wel
 
 Offizielle Quarto Dokumentation: https://quarto.org/docs/guide/
 
-Installationsanleitung:
-: a
+[Installationsanleitung]()
 
 
